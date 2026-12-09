@@ -327,6 +327,80 @@ nav a:hover {
   font-size: 0.94rem;
 }
 
+/* Conversations / Episode list */
+.episode-list {
+  display: grid;
+}
+
+.episode-row {
+  display: grid;
+  grid-template-columns: 56px minmax(0, 1fr) auto;
+  gap: 24px 36px;
+  align-items: start;
+  padding: 32px 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.episode-num {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  padding-top: 6px;
+}
+
+.episode-body h3 {
+  font-size: clamp(1.25rem, 2vw, 1.6rem);
+  margin-bottom: 10px;
+}
+
+.episode-body p {
+  margin: 0;
+  color: var(--muted);
+  max-width: 640px;
+  font-size: 0.96rem;
+}
+
+.episode-links {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  padding-top: 4px;
+}
+
+.dark-link {
+  border-bottom-color: rgba(0, 0, 0, 0.45);
+  color: var(--ink);
+}
+
+.dark-link:hover {
+  border-color: var(--muted);
+  color: var(--muted);
+}
+
+.platform-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 14px 28px;
+  margin-top: 32px;
+}
+
+.platform-strip .kicker {
+  margin: 0;
+  color: var(--muted);
+}
+
+.platform-strip a {
+  font-size: 0.85rem;
+  font-weight: 500;
+  border-bottom: 1px solid var(--rule);
+  padding-bottom: 2px;
+}
+
+.platform-strip a:hover {
+  border-color: var(--ink);
+}
+
 /* Connect links */
 .link-row {
   display: flex;
@@ -381,9 +455,10 @@ nav a:hover {
 @media (max-width: 960px) {
   .page-hero .wrap,
   .section-head,
-  .about-grid {
+  .about-grid,
+  .episode-row {
     grid-template-columns: 1fr;
-    gap: 28px;
+    gap: 18px;
   }
   .process-grid {
     grid-template-columns: repeat(2, 1fr);
