@@ -15,8 +15,8 @@ Rick Meros started his career in the service industry without inherited wealth b
 
 ## Meros Group Divisions
 Meros Group Limited operates across four public divisions:
-1. Sales: Professionals Meros Group (offices in Onehunga, Pt. Chevalier, and the Hibiscus Coast)
-2. Rentals: Professionals Property Management (around 700 residential, corporate, and international rental properties across Auckland and Whangarei)
+1. Sales: Professionals (Auckland offices in Albany, Epsom, Hibiscus Coast, Onehunga and Pt. Chevalier)
+2. Rentals: Professionals Property Management (around 700 residential, corporate, and international rental properties across Auckland and Whangārei)
 3. Services: Meros Group Services, including Spaces (home staging) and Carpet Lab (carpet and upholstery care), plus vetted partner trades
 4. Tech: Meros Group Technology, building internal software and AI workflows anchored by Meros Group Companion
 
@@ -24,7 +24,7 @@ Meros Group Limited operates across four public divisions:
 - Website: https://rickmeros.com/
 - Company: https://meros.co.nz/
 - Company Bio: https://meros.co.nz/rick-meros/
-- Professionals Group Page: https://www.professionals.co.nz/meros-group
+- Professionals: https://www.professionals.co.nz/meros-group
 - LinkedIn: https://www.linkedin.com/in/rickmeros
 - Instagram: https://www.instagram.com/rick.meros
 - X: https://x.com/rickmeros
